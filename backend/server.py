@@ -85,37 +85,24 @@ async def generate_prompt(request: PromptRequest):
 
 @api_router.post("/generate-image", response_model=ImageResponse)
 async def generate_image(request: ImageRequest):
-    """Generate image from prompt using OpenAI DALL-E"""
+    """Generate image from prompt using OpenAI gpt-image-1"""
     try:
-        async with httpx.AsyncClient(timeout=120.0) as http_client:
-            response = await http_client.post(
-                "https://api.openai.com/v1/images/generations",
-                headers={
-                    "Authorization": f"Bearer {api_key}",
-                    "Content-Type": "application/json"
-                },
-                json={
-                    "model": "gpt-image-1",
-                    "prompt": request.prompt,
-                    "n": 1,
-                    "size": "1024x1024",
-                    "quality": "standard"
-                }
-            )
-            
-            if response.status_code != 200:
-                error_detail = response.json() if response.text else {}
-                raise HTTPException(
-                    status_code=response.status_code,
-                    detail=f"فشل في توليد الصورة: {error_detail}"
-                )
-            
-            result = response.json()
-            image_url = result["data"][0]["url"]
-            
-            return ImageResponse(image_url=image_url)
-    except httpx.TimeoutException:
-        raise HTTPException(status_code=504, detail="انتهت مهلة توليد الصورة")
+        image_gen = OpenAIImageGeneration(api_key=api_key)
+        
+        images = await image_gen.generate_images(
+            prompt=request.prompt,
+            model="gpt-image-1",
+            number_of_images=1
+        )
+        
+        if not images or len(images) == 0:
+            raise HTTPException(status_code=500, detail="لم يتم توليد أي صورة")
+        
+        # Convert image bytes to base64 data URL
+        image_base64 = base64.b64encode(images[0]).decode('utf-8')
+        image_url = f"data:image/png;base64,{image_base64}"
+        
+        return ImageResponse(image_url=image_url)
     except Exception as e:
         logging.error(f"Error generating image: {str(e)}")
         raise HTTPException(status_code=500, detail=f"فشل في توليد الصورة: {str(e)}")
