@@ -1,0 +1,136 @@
+{
+  "identity": {
+    "persona": "E1 - The Anti-AI Designer",
+    "mission": "Create a 'Luxury Tech' SaaS that feels like a magical artifact, not a tool. Fusion of Arabic Calligraphy aesthetics with Cyberpunk Neon.",
+    "principles": [
+      "Fusion over Imitation: Mix Arabic heritage with Futurism.",
+      "Emotion First: Every interaction must feel 'Magical'.",
+      "Content is King: The generated images are the heroes.",
+      "Negative Space: Luxurious breathing room.",
+      "Contrast: Deep blacks vs. Luminous Golds."
+    ]
+  },
+  "typography": {
+    "font_family": {
+      "arabic": "Tajawal, sans-serif",
+      "english": "Outfit, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "weights": {
+      "light": 300,
+      "regular": 400,
+      "medium": 500,
+      "bold": 700,
+      "black": 900
+    },
+    "usage": {
+      "headings": "font-arabic font-bold tracking-tight",
+      "body": "font-arabic font-medium leading-relaxed",
+      "ui_labels": "font-english font-medium tracking-wide uppercase text-xs"
+    }
+  },
+  "colors": {
+    "palette": {
+      "background": {
+        "default": "#050505",
+        "paper": "#0A0A0A",
+        "subtle": "#121212"
+      },
+      "primary": {
+        "default": "#F59E0B",
+        "hover": "#D97706",
+        "foreground": "#000000",
+        "gradient": "linear-gradient(135deg, #F59E0B 0%, #F2C94C 100%)"
+      },
+      "secondary": {
+        "default": "#27272A",
+        "foreground": "#FFFFFF"
+      },
+      "accent": {
+        "purple": "#8B5CF6",
+        "cyan": "#06B6D4",
+        "rose": "#F43F5E"
+      },
+      "text": {
+        "primary": "#FFFFFF",
+        "secondary": "#A1A1AA",
+        "muted": "#52525B"
+      },
+      "border": {
+        "default": "#27272A",
+        "active": "#F59E0B"
+      }
+    },
+    "gradients": {
+      "gold_glow": "bg-gradient-to-r from-amber-500 to-yellow-400",
+      "dark_glass": "bg-black/40 backdrop-blur-xl border-white/10"
+    }
+  },
+  "layout": {
+    "spacing": {
+      "container_padding": "p-6 md:p-12 lg:p-24",
+      "section_gap": "gap-12 md:gap-24",
+      "element_gap": "gap-4 md:gap-8"
+    },
+    "grid_system": {
+      "gallery": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6",
+      "dashboard": "grid grid-cols-12 gap-6"
+    },
+    "rtl_strategy": {
+      "direction": "rtl",
+      "margins": "Use ms-* (margin-start) and me-* (margin-end) instead of ml/mr",
+      "paddings": "Use ps-* (padding-start) and pe-* (padding-end) instead of pl/pr",
+      "text_align": "text-right"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-gradient-to-r from-amber-500 to-yellow-500 text-black font-bold rounded-full px-8 py-3 hover:shadow-[0_0_20px_rgba(245,158,11,0.4)] transition-all duration-300 transform hover:-translate-y-1",
+      "secondary": "bg-white/5 border border-white/10 text-white rounded-full px-8 py-3 hover:bg-white/10 transition-all duration-300",
+      "ghost": "text-zinc-400 hover:text-white transition-colors"
+    },
+    "inputs": {
+      "default": "bg-zinc-900/50 border border-zinc-800 rounded-xl px-4 py-3 text-white placeholder:text-zinc-600 focus:border-amber-500 focus:ring-1 focus:ring-amber-500 transition-all outline-none",
+      "area": "min-h-[120px] resize-none"
+    },
+    "cards": {
+      "glass": "bg-zinc-900/40 backdrop-blur-md border border-white/5 rounded-2xl overflow-hidden hover:border-amber-500/30 transition-all duration-500 group",
+      "solid": "bg-zinc-900 border border-zinc-800 rounded-2xl"
+    },
+    "navigation": {
+      "sidebar": "fixed right-0 top-0 h-full w-64 bg-black/90 backdrop-blur-xl border-l border-white/5 z-50",
+      "navbar": "fixed top-0 w-full z-40 bg-black/50 backdrop-blur-lg border-b border-white/5"
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": "backdrop-blur-xl bg-white/5 border border-white/10",
+    "neon_glow": "shadow-[0_0_30px_-5px_rgba(245,158,11,0.3)]",
+    "grain": "before:content-[''] before:fixed before:inset-0 before:bg-[url('https://grainy-gradients.vercel.app/noise.svg')] before:opacity-[0.03] before:pointer-events-none before:z-50"
+  },
+  "assets": {
+    "logo_url": "https://customer-assets.emergentagent.com/job_f37f7a54-f56e-42fd-b8bb-928bb0a9e0f5/artifacts/z7sbsytw_%D8%B4%D8%B9%D8%A7%D8%B1%20%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%20%D8%A7%D9%84%D8%A3%D8%A8%D8%B9%D8%A7%D8%AF%20%D9%84.png",
+    "placeholders": {
+      "gallery_1": "https://images.unsplash.com/photo-1692607520478-8f4645adca1a?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "gallery_2": "https://images.unsplash.com/photo-1676316693961-fd2ef42edb6b?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "gallery_3": "https://images.unsplash.com/photo-1764350491522-b2b891b2cf45?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "gallery_4": "https://images.unsplash.com/photo-1764437018245-2dbf4d199d81?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "hero_bg": "https://images.unsplash.com/photo-1758637612400-09e155a1278c?crop=entropy&cs=srgb&fm=jpg&q=85"
+    }
+  },
+  "instructions_to_main_agent": [
+    "1. SETUP: Install 'lucide-react' for icons. Use 'Tajawal' font from Google Fonts.",
+    "2. RTL: Ensure the <html> tag has dir='rtl'. Use logical properties (ms-, me-, ps-, pe-) for spacing.",
+    "3. THEME: Force Dark Mode. There is no light mode. The app is a dark, cinematic experience.",
+    "4. COMPONENTS: Use the provided 'glass' styles for all containers. Do not use solid opaque backgrounds for main content areas.",
+    "5. LOGO: Use the provided logo URL in the sidebar/header. Adjust size to h-10 or h-12.",
+    "6. ANIMATION: Add subtle entry animations (fade-in-up) to all gallery items and generated images.",
+    "7. TESTING: Add data-testid to all inputs, buttons, and generated images."
+  ],
+  "universal_guidelines": [
+    "Do not use 'Inter' font.",
+    "Do not use purple/teal for primary actions (Use Gold/Amber).",
+    "Do not center everything. Use asymmetry.",
+    "Use 2-3x more padding than usual.",
+    "Always add hover states with text color changes."
+  ]
+}
